@@ -1,0 +1,7 @@
+ts_code,symbol,name,exchange,list_date,industry,market,is_st,status,updated_at
+000001.SZ,000001,PingAnBank,SZSE,19910403,Bank,Main,0,listed,2024-01-31T18:00:00
+600519.SH,600519,KweichowMoutai,SSE,20010827,Consumer,Main,0,listed,2024-01-31T18:00:00
+000002.SZ,000002,VankeA,SZSE,19910129,RealEstate,Main,0,listed,2024-01-31T18:00:00
+300750.SZ,300750,CATL,SZSE,20231201,PowerEquipment,ChiNext,0,listed,2024-01-31T18:00:00
+600000.SH,600000,SPDB,SSE,19991110,Bank,Main,0,delisting_risk,2024-01-31T18:00:00
+000999.SZ,000999,SampleST,SZSE,20000101,Healthcare,Main,1,listed,2024-01-31T18:00:00
